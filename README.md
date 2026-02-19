@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi there, I'm Anash! 👋
 
-<!--
-**AnashKarni/AnashKarni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 On a 120-Day Challenge to master Data Science, ML, and GenAI from scratch.
+🎯 My mission: To build high-impact tech solutions and secure a role in a top GCC company in Hyderabad.
 
-Here are some ideas to get you started:
+### 🛠️ My Tech Stack
+* **Languages:** Python, SQL
+* **Data Science & AI:** Statistics, Machine Learning, Generative AI (LLMs/RAG)
+* **Tools:** Streamlit, Pandas, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 What I'm Currently Working On
+* Deep diving into Python OOPs and Linear Algebra.
+* Building practical Data Science and AI dashboards (like my recent 'Risk Intelligence & Automation' project).
+
+📫 **Let's Connect:** [ linkedin.com/in/anash-karni-51b247380 ]
