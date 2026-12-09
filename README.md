@@ -12,4 +12,4 @@ Hi there, I'm Anash! 👋
 * Deep diving into Python OOPs and Linear Algebra.
 * Building practical Data Science and AI dashboards (like my recent 'Risk Intelligence & Automation' project).
 
-📫 **Let's Connect:** [ linkedin.com/in/anash-karni-51b247380 ]
+📫 **Let's Connect:** [ https://www.linkedin.com/in/anash-karni-51b247380/ ]
